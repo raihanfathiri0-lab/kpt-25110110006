@@ -1,0 +1,17 @@
+N rumah                : 500
+Waktu serial           : 10.25 detik
+Total padam (500 Wh)   : 2998958
+Total padam (20000 Wh) : 2120025
+Terbuang (5000 Wh)     : 13884260
+Jumlah ukuran terkecil : 0
+cs ukuran terkecil     : 0
+Nilai cek              : 103191683
+N rumah                : 500
+Workers                : 4
+Waktu paralel          : 6.47 detik
+Total padam (500 Wh)   : 2998958
+Total padam (20000 Wh) : 2120025
+Terbuang (5000 Wh)     : 13884260
+Jumlah ukuran terkecil : 0
+cs ukuran terkecil     : 0
+Nilai cek              : 103191683

@@ -6,35 +6,31 @@ UKURAN_BATERAI = list(range(500, 20001, 500))
 INDEKS_5000 = UKURAN_BATERAI.index(5000)       
 MOD_CS = (1 << 61) - 1                        
 
-
 def simulasi_satu_rumah(prod_list, kons_list):
-    """Simulasi 40 ukuran baterai selama 8760 jam untuk 1 rumah."""
+    """Simulasi 40 ukuran baterai selama 8760 jam untuk 1 rumah (teroptimasi)."""
+    # Hitung selisih energi bersih per jam sekali saja di luar loop 40 ukuran
+    delta = [
+        ((p - k) * 90) // 100 if p >= k else (p - k)
+        for p, k in zip(prod_list, kons_list)
+    ]
+
     padam_per_ukuran = [0] * len(UKURAN_BATERAI)
     terbuang_5000 = 0
     ukuran_terkecil = 0
 
     for u_idx, kapasitas in enumerate(UKURAN_BATERAI):
-        isi = kapasitas // 2  # Mulai setengah penuh
+        isi = kapasitas // 2
         padam = 0
         terbuang = 0
 
-        for prod, kons in zip(prod_list, kons_list):
-            if prod >= kons:
-                lebih = prod - kons
-                masuk = (lebih * 90) // 100  # Efisiensi 90% pembagian bulat
-                isi_baru = isi + masuk
-                if isi_baru > kapasitas:
-                    terbuang += isi_baru - kapasitas
-                    isi = kapasitas
-                else:
-                    isi = isi_baru
-            else:
-                kurang = kons - prod
-                if isi >= kurang:
-                    isi -= kurang
-                else:
-                    isi = 0
-                    padam += 1
+        for d in delta:
+            isi += d
+            if isi > kapasitas:
+                terbuang += isi - kapasitas
+                isi = kapasitas
+            elif isi < 0:
+                isi = 0
+                padam += 1
 
         padam_per_ukuran[u_idx] = padam
         if u_idx == INDEKS_5000:
@@ -43,7 +39,6 @@ def simulasi_satu_rumah(prod_list, kons_list):
             ukuran_terkecil = kapasitas
 
     return padam_per_ukuran, terbuang_5000, ukuran_terkecil
-
 
 def hitung_blok(produksi_blok, konsumsi_blok):
     """Menghitung satu potong blok (maksimal 100 rumah)."""
