@@ -1,0 +1,40 @@
+N rumah                : 500
+Waktu serial           : 17.05 detik
+Total padam (500 Wh)   : 2998958
+Total padam (20000 Wh) : 2120025
+Terbuang (5000 Wh)     : 13884260
+Jumlah ukuran terkecil : 0
+cs ukuran terkecil     : 0
+Nilai cek              : 103191683
+N rumah                : 500
+Waktu serial           : 16.04 detik
+Total padam (500 Wh)   : 2998958
+Total padam (20000 Wh) : 2120025
+Terbuang (5000 Wh)     : 13884260
+Jumlah ukuran terkecil : 0
+cs ukuran terkecil     : 0
+Nilai cek              : 103191683
+N rumah                : 500
+Waktu serial           : 18.10 detik
+Total padam (500 Wh)   : 2998958
+Total padam (20000 Wh) : 2120025
+Terbuang (5000 Wh)     : 13884260
+Jumlah ukuran terkecil : 0
+cs ukuran terkecil     : 0
+Nilai cek              : 103191683
+N rumah                : 500
+Waktu serial           : 18.20 detik
+Total padam (500 Wh)   : 2998958
+Total padam (20000 Wh) : 2120025
+Terbuang (5000 Wh)     : 13884260
+Jumlah ukuran terkecil : 0
+cs ukuran terkecil     : 0
+Nilai cek              : 103191683
+N rumah                : 500
+Waktu serial           : 18.18 detik
+Total padam (500 Wh)   : 2998958
+Total padam (20000 Wh) : 2120025
+Terbuang (5000 Wh)     : 13884260
+Jumlah ukuran terkecil : 0
+cs ukuran terkecil     : 0
+Nilai cek              : 103191683

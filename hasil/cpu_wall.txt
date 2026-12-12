@@ -1,0 +1,3 @@
+wall=15.69s
+cpu=15.67s
+rasio_cpu_wall=0.999
